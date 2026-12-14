@@ -15,6 +15,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write # para o alerta de falha abrir/comentar issue
 
 concurrency:
   group: cursos-refresh
@@ -40,8 +41,10 @@ jobs:
           node-version: 22
 
       - name: Instalar navegador para os portais dinâmicos
+        # Playwright >= 1.61 suporta o Ubuntu 26.04 do ubuntu-latest;
+        # a 1.55.0 quebrava a instalação do Chromium (45 runs falhos desde 29/10/2026).
         run: |
-          npm install --no-save --no-package-lock playwright@1.55.0
+          npm install --no-save --no-package-lock playwright@1.65.2
           npx playwright install --with-deps chromium
 
       - name: Buscar cursos novos nos portais
@@ -77,3 +80,18 @@ jobs:
       - name: Publicar
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Avisar falha da coleta
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Coleta diária de cursos falhou"
+          existing="$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number // empty')"
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "Nova falha da coleta diária em $(date -u '+%Y-%m-%d %H:%M UTC'). Run: $RUN_URL"
+          else
+            body="$(printf 'A coleta diária de cursos falhou em %s.\n\nRun: %s\n\nFeche esta issue quando a coleta voltar a passar; enquanto ela estiver aberta, novas falhas entram como comentário aqui em vez de abrir outra issue.' "$(date -u '+%Y-%m-%d %H:%M UTC')" "$RUN_URL")"
+            gh issue create --title "$title" --body "$body"
+          fi
