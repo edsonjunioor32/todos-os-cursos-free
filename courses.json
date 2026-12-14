@@ -159,7 +159,7 @@
       "description": "Curso localizado no catálogo de cursos da Santander Open Academy.",
       "portal": "Santander Open Academy",
       "source": "https://www.santanderopenacademy.com/pt_br/index.html",
-      "title": "Domine a IA com Gemini",
+      "title": "Curso Santander Google Domine a IA com Gemini Tecnologia",
       "url": "https://app.santanderopenacademy.com/pt-BR/course/master-ai-with-gemini"
     },
     {
@@ -231,7 +231,7 @@
       "description": "Curso localizado no catálogo de cursos da Santander Open Academy.",
       "portal": "Santander Open Academy",
       "source": "https://www.santanderopenacademy.com/pt_br/index.html",
-      "title": "Excel – do básico ao intermediário",
+      "title": "Curso Santander Santander Open Academy Excel – do básico ao intermediário Ferramentas",
       "url": "https://app.santanderopenacademy.com/pt-BR/course/excel"
     },
     {
@@ -258,7 +258,7 @@
       "description": "Curso localizado no catálogo de cursos da Santander Open Academy.",
       "portal": "Santander Open Academy",
       "source": "https://www.santanderopenacademy.com/pt_br/index.html",
-      "title": "Marketing Digital",
+      "title": "Curso Santander The University of Chicago Marketing Digital Competências",
       "url": "https://app.santanderopenacademy.com/pt-BR/course/digital-marketing"
     },
     {
@@ -8345,6 +8345,51 @@
       "source": "https://pb.loja.sebrae.com.br/cursos/cursos-online?price=0--1",
       "title": "Marketing digital: estratégias e aplicações para conquistar clientes",
       "url": "https://pb.loja.sebrae.com.br/marketing-digital-estrategias-e-aplicacoes-para-conquistar-clientes-1-372000110038"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso gratuito localizado no catálogo do Sebrae Paraíba.",
+      "portal": "Sebrae Paraíba",
+      "source": "https://pb.loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Gestão empresarial para os desafios do mercado audiovisual",
+      "url": "https://pb.loja.sebrae.com.br/gest-o-empresarial-para-os-desafios-do-mercado-audiovisual-1-372000022394"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso gratuito localizado no catálogo do Sebrae Paraíba.",
+      "portal": "Sebrae Paraíba",
+      "source": "https://pb.loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Favela é potência, bora decolar!",
+      "url": "https://pb.loja.sebrae.com.br/favela-e-potencia-bora-decolar-1-372000110039"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso gratuito localizado no catálogo do Sebrae Paraíba.",
+      "portal": "Sebrae Paraíba",
+      "source": "https://pb.loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Professor Empreendedor - ISECENSA",
+      "url": "https://pb.loja.sebrae.com.br/professor-empreendedor-isecensa-1-372000112431"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso gratuito localizado no catálogo do Sebrae Paraíba.",
+      "portal": "Sebrae Paraíba",
+      "source": "https://pb.loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Trilha Games - Starter",
+      "url": "https://pb.loja.sebrae.com.br/trilha-games-starter-1-372000119588"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso gratuito localizado no catálogo do Sebrae Paraíba.",
+      "portal": "Sebrae Paraíba",
+      "source": "https://pb.loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Quero ser um franqueado",
+      "url": "https://pb.loja.sebrae.com.br/quero-ser-um-franqueado-1-372000086225"
     },
     {
       "category": "Cursos gratuitos",
@@ -20758,6 +20803,51 @@
       "source": "https://www.coursera.org/courses?query=free",
       "title": "Learn Web Design: Beginner's Guide To Building Websites",
       "url": "https://www.coursera.org/learn/learn-web-design"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "maybe",
+      "description": "Curso listado na busca gratuita da Coursera; condições de certificado podem variar.",
+      "portal": "Coursera",
+      "source": "https://www.coursera.org/courses?query=free",
+      "title": "Design Fundamentals with AI",
+      "url": "https://www.coursera.org/learn/design-fundamentals-ai"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "maybe",
+      "description": "Curso listado na busca gratuita da Coursera; condições de certificado podem variar.",
+      "portal": "Coursera",
+      "source": "https://www.coursera.org/courses?query=free",
+      "title": "Flat UI Design: Buttons, Forms and App Interfaces",
+      "url": "https://www.coursera.org/learn/flat-ui-design-buttons-forms-and-app-interfaces"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "maybe",
+      "description": "Curso listado na busca gratuita da Coursera; condições de certificado podem variar.",
+      "portal": "Coursera",
+      "source": "https://www.coursera.org/courses?query=free",
+      "title": "Advanced C++: Standard Library, Templates, and Boost",
+      "url": "https://www.coursera.org/learn/wiley-advanced-c-standard-library-templates-and-boost"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "maybe",
+      "description": "Curso listado na busca gratuita da Coursera; condições de certificado podem variar.",
+      "portal": "Coursera",
+      "source": "https://www.coursera.org/courses?query=free",
+      "title": "The Science of the Solar System",
+      "url": "https://www.coursera.org/learn/solar-system"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "maybe",
+      "description": "Curso listado na busca gratuita da Coursera; condições de certificado podem variar.",
+      "portal": "Coursera",
+      "source": "https://www.coursera.org/courses?query=free",
+      "title": "Bias-Free Hiring - Practical Recruitment for Inclusive Teams",
+      "url": "https://www.coursera.org/learn/packt-bias-free-hiring-practical-recruitment-for-inclusive-teams"
     },
     {
       "category": "Idiomas",
@@ -38901,7 +38991,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Introdução ao HTML e CSS Sobre esta atividade de aprendizado Information Management HTML 1 a 3 horas Intermediário",
+      "title": "Introdução ao HTML e CSS Sobre esta atividade de aprendizado Cascading Style Sheets CSS HTML 1 a 3 horas Intermediário",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058939?lang=pt-br"
     },
     {
@@ -38928,7 +39018,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Explorando os aspectos básicos do gerenciamento de projeto Bem-vindo ao mundo do gerenciamento de projeto: o que é, como funciona e por que é importante! Product Management Appl...",
+      "title": "Explorando os aspectos básicos do gerenciamento de projeto Bem-vindo ao mundo do gerenciamento de projeto: o que é, como funciona e por que é importante! Project Management Stak...",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3826383?lang=pt-br"
     },
     {
@@ -39018,7 +39108,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Desenvolva uma IA mais inteligente com embeddings Desenvolva uma IA mais inteligente com embeddings Image Annotation VectorCAST 3 a 10 horas Avançado",
+      "title": "Desenvolva uma IA mais inteligente com embeddings Desenvolva uma IA mais inteligente com embeddings Search Engine Algorithms VectorCAST 3 a 10 horas Avançado",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3947353?lang=pt-br"
     },
     {
@@ -39117,7 +39207,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Teste e Implementação de Website Sobre esta atividade de aprendizado Software Testing Version Control 1 a 3 horas Intermediário",
+      "title": "Teste e Implementação de Website Sobre esta atividade de aprendizado Feature Films Software Testing 1 a 3 horas Intermediário",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058941?lang=pt-br"
     },
     {
@@ -39126,7 +39216,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Dando Sentido aos Dados Selecione Ir para atividade para abrir o conteúdo! Decision Making Data Interpretation 1 a 3 horas Fundamental",
+      "title": "Dando Sentido aos Dados Selecione Ir para atividade para abrir o conteúdo! Data Analysis Work Ethic 1 a 3 horas Fundamental",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4065068?lang=pt-br"
     },
     {
@@ -39396,7 +39486,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Dando Vida a Websites com JavaScript Sobre esta atividade de aprendizado Python Interactive Content 1 a 3 horas Intermediário",
+      "title": "Dando Vida a Websites com JavaScript Sobre esta atividade de aprendizado Python Event Planning 1 a 3 horas Intermediário",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058940?lang=pt-br"
     },
     {
@@ -39810,7 +39900,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Desenvolva uma Página da Web de Lista de Tarefas Interativa Sobre esta atividade de aprendizado CSS Design Web Application Security Testing 1 a 3 horas Intermediário",
+      "title": "Desenvolva uma Página da Web de Lista de Tarefas Interativa Sobre esta atividade de aprendizado Cascading Style Sheets CSS CSS Design 1 a 3 horas Intermediário",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058942?lang=pt-br"
     },
     {
@@ -39900,7 +39990,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Desenvolvendo Sites para a Web Sobre esta atividade de aprendizado HTML HTML5 1 a 3 horas Intermediário",
+      "title": "Desenvolvendo Sites para a Web Sobre esta atividade de aprendizado HTML5 CSS 1 a 3 horas Intermediário",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058938?lang=pt-br"
     },
     {
@@ -40215,7 +40305,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Desenvolva uma IA mais inteligente com embeddings Desenvolva uma IA mais inteligente com embeddings Image Annotation VectorCAST 3 a 10 horas Avançado",
+      "title": "Desenvolva uma IA mais inteligente com embeddings Desenvolva uma IA mais inteligente com embeddings Search Engine Algorithms VectorCAST 3 a 10 horas Avançado",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3947353?ngo-id=0302&lang=pt-br"
     },
     {
@@ -40449,7 +40539,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Solução de problemas e pensamento crítico Grandes profissionais não apenas reagem aos problemas; eles os resolvem com clareza e criatividade. Critical Thinking Decision Making 1...",
+      "title": "Solução de problemas e pensamento crítico Grandes profissionais não apenas reagem aos problemas; eles os resolvem com clareza e criatividade. Decision Making Problem Solving 1 a...",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3953916?lang=pt-br"
     },
     {
@@ -41954,6 +42044,69 @@
       "source": "https://learn.microsoft.com/pt-br/training/browse/",
       "title": "Gere previsões em lote usando um modelo implantado no Microsoft Fabric",
       "url": "https://learn.microsoft.com/pt-br/training/modules/generate-batch-predictions-fabric"
+    },
+    {
+      "category": "Tecnologia",
+      "cert": "maybe",
+      "description": "Módulo ou roteiro gratuito do Microsoft Learn em português.",
+      "portal": "Microsoft Learn",
+      "source": "https://learn.microsoft.com/pt-br/training/browse/",
+      "title": "Resiliência operacional, segurança e capacidade",
+      "url": "https://learn.microsoft.com/pt-br/training/modules/sovereignty-operational-resilience"
+    },
+    {
+      "category": "Tecnologia",
+      "cert": "maybe",
+      "description": "Módulo ou roteiro gratuito do Microsoft Learn em português.",
+      "portal": "Microsoft Learn",
+      "source": "https://learn.microsoft.com/pt-br/training/browse/",
+      "title": "Configurar instâncias de contêiner do Azure",
+      "url": "https://learn.microsoft.com/pt-br/training/modules/configure-azure-container-instances"
+    },
+    {
+      "category": "Tecnologia",
+      "cert": "maybe",
+      "description": "Módulo ou roteiro gratuito do Microsoft Learn em português.",
+      "portal": "Microsoft Learn",
+      "source": "https://learn.microsoft.com/pt-br/training/browse/",
+      "title": "Configurar o Serviço de Aplicativo do Azure",
+      "url": "https://learn.microsoft.com/pt-br/training/modules/configure-azure-app-services"
+    },
+    {
+      "category": "Tecnologia",
+      "cert": "maybe",
+      "description": "Módulo ou roteiro gratuito do Microsoft Learn em português.",
+      "portal": "Microsoft Learn",
+      "source": "https://learn.microsoft.com/pt-br/training/browse/",
+      "title": "Descrever os principais componentes arquitetônicos do Azure",
+      "url": "https://learn.microsoft.com/pt-br/training/modules/describe-core-architectural-components-of-azure"
+    },
+    {
+      "category": "Tecnologia",
+      "cert": "maybe",
+      "description": "Módulo ou roteiro gratuito do Microsoft Learn em português.",
+      "portal": "Microsoft Learn",
+      "source": "https://learn.microsoft.com/pt-br/training/browse/",
+      "title": "Entender o Microsoft Entra ID",
+      "url": "https://learn.microsoft.com/pt-br/training/modules/understand-azure-active-directory"
+    },
+    {
+      "category": "Tecnologia",
+      "cert": "maybe",
+      "description": "Módulo ou roteiro gratuito do Microsoft Learn em português.",
+      "portal": "Microsoft Learn",
+      "source": "https://learn.microsoft.com/pt-br/training/browse/",
+      "title": "Gerenciar configurações de aplicativo com a Configuração de Aplicativos do Azure",
+      "url": "https://learn.microsoft.com/pt-br/training/modules/manage-app-settings-app-config"
+    },
+    {
+      "category": "Tecnologia",
+      "cert": "maybe",
+      "description": "Módulo ou roteiro gratuito do Microsoft Learn em português.",
+      "portal": "Microsoft Learn",
+      "source": "https://learn.microsoft.com/pt-br/training/browse/",
+      "title": "Gerencie usuários, grupos e licenças no Microsoft Entra ID usando o Windows PowerShell",
+      "url": "https://learn.microsoft.com/pt-br/training/modules/manage-users-groups-licenses-azure-active-directory-use-windows-powershell"
     },
     {
       "category": "Gestão de pessoas",
@@ -49099,16 +49252,16 @@
     "Escola Virtual": "46 cursos encontrados; 61 mantidos no catálogo.",
     "FGV": "226 cursos encontrados; 229 mantidos no catálogo.",
     "Harvard": "129 cursos encontrados; 142 mantidos no catálogo.",
-    "Santander Open Academy": "297 cursos encontrados; 359 mantidos no catálogo.",
+    "Santander Open Academy": "289 cursos encontrados; 359 mantidos no catálogo.",
     "Nação Fluente": "1 cursos mantidos no catálogo.",
-    "Senar EAD": "254 cursos encontrados; 257 mantidos no catálogo. Fonte reportou 256.",
-    "Sebrae Paraíba": "48 cursos encontrados; 62 mantidos no catálogo.",
+    "Senar EAD": "64 cursos encontrados; 257 mantidos no catálogo. Fonte reportou 256.",
+    "Sebrae Paraíba": "41 cursos encontrados; 67 mantidos no catálogo.",
     "UEMP": "15 cursos encontrados; 19 mantidos no catálogo.",
     "MEC Idiomas": "1 cursos mantidos no catálogo.",
     "HCX FMUSP": "12 cursos encontrados; 22 mantidos no catálogo.",
     "Prime Cursos": "551 cursos encontrados; 553 mantidos no catálogo.",
     "Senac EAD": "21 cursos encontrados; 108 mantidos no catálogo.",
-    "Coursera": "71 cursos encontrados; 174 mantidos no catálogo.",
+    "Coursera": "78 cursos encontrados; 179 mantidos no catálogo.",
     "Udemy": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado.",
     "Fundação Itaú Autoformativos": "174 cursos encontrados; 342 mantidos no catálogo.",
     "Fundação Itaú Mediados": "24 cursos encontrados; 46 mantidos no catálogo.",
@@ -49119,7 +49272,7 @@
     "Khan Academy": "26 cursos encontrados; 26 mantidos no catálogo.",
     "Escola Virtual Gov": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado.",
     "IBM SkillsBuild": "226 cursos encontrados; 227 mantidos no catálogo.",
-    "Microsoft Learn": "55 cursos encontrados; 159 mantidos no catálogo.",
+    "Microsoft Learn": "58 cursos encontrados; 166 mantidos no catálogo.",
     "Escola de Pessoas": "90 cursos encontrados; 117 mantidos no catálogo.",
     "Cisco CiberEducação": "1 cursos encontrados; 1 mantidos no catálogo.",
     "PUCRS Online": "45 cursos encontrados; 45 mantidos no catálogo.",
@@ -49130,7 +49283,7 @@
     "Databricks Academy": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado.",
     "RD Station University": "45 cursos encontrados; 45 mantidos no catálogo.",
     "Eu Capacito": "273 cursos encontrados; 273 mantidos no catálogo.",
-    "UNA-SUS": "35 cursos encontrados; 35 mantidos no catálogo.",
+    "UNA-SUS": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado.",
     "ENAP": "911 cursos encontrados; 959 mantidos no catálogo. Fonte reportou 911."
   },
   "generatedAt": "2026-12-14",
@@ -49151,10 +49304,6 @@
     {
       "portal": "Senar EAD",
       "url": "https://ead.senar.org.br/cursos"
-    },
-    {
-      "portal": "Sebrae Paraíba",
-      "url": "https://pb.loja.sebrae.com.br/cursos/cursos-online"
     },
     {
       "portal": "Escola Virtual",
@@ -49294,5 +49443,6 @@
       "portal": "e-Aulas USP",
       "url": "https://eaulas.usp.br/portal/profession.action?profession=Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+e+Inform%C3%A1tica"
     }
-  ]
+  ],
+  "degradedSources": []
 }
