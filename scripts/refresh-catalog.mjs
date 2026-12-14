@@ -964,20 +964,6 @@ const CATALOGS = [
     maxPages: 20,
     minimumRecords: 20,
     failOnIncomplete: true
-  },
-  {
-    portal: "Unicamp MOOCs",
-    source: "https://moocs.ggte.unicamp.br/courses",
-    urls: ["https://moocs.ggte.unicamp.br/courses"],
-    hosts: ["moocs.ggte.unicamp.br"],
-    match: /moocs\.ggte\.unicamp\.br\/course\/[^/?#]+\/intro/i,
-    category: "Cursos gratuitos",
-    cert: "check",
-    description: "Curso aberto e gratuito da Unicamp (MOOC).",
-    waitMs: 3000,
-    maxPages: 5,
-    minimumRecords: 3,
-    failOnIncomplete: true
   }
 ];
 
