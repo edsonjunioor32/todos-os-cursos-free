@@ -893,7 +893,63 @@ const CATALOGS = [
     cert: "check",
     description: "Curso gratuito da Maratona CiberEducação Cisco Brasil."
   }
-
+,
+  {
+    portal: "Kultivi",
+    sitemap: true,
+    source: "https://kultivi.com/cursos",
+    urls: [],
+    hosts: ["kultivi.com"],
+    // Só /curso/ (gratuito); /loja/ é produto pago e fica fora.
+    match: /kultivi\.com\/curso\/[^/?#]+/i,
+    category: "Cursos gratuitos",
+    cert: "maybe",
+    description: "Curso gratuito da Kultivi, descoberto pelo sitemap oficial.",
+    minimumRecords: 100,
+    failOnIncomplete: true
+  },
+  {
+    portal: "DIO",
+    sitemap: true,
+    source: "https://www.dio.me/catalog",
+    urls: [],
+    hosts: ["www.dio.me"],
+    // Só bootcamps (programas gratuitos com parceiros); /courses/ inclui
+    // conteúdo do plano pago DIO Pro e fica fora.
+    match: /dio\.me\/bootcamp\/[^/?#]+/i,
+    category: "Tecnologia",
+    cert: "free",
+    description: "Bootcamp gratuito da DIO com empresas parceiras, descoberto pelo sitemap oficial.",
+    minimumRecords: 10,
+    failOnIncomplete: true
+  },
+  {
+    portal: "HubSpot Academy",
+    sitemap: true,
+    source: "https://academy.hubspot.com/courses",
+    urls: [],
+    hosts: ["academy.hubspot.com"],
+    match: /academy\.hubspot\.com\/courses\/[^/?#]+/i,
+    category: "Marketing e vendas",
+    cert: "free",
+    description: "Curso gratuito da HubSpot Academy, descoberto pelo sitemap oficial.",
+    minimumRecords: 30,
+    failOnIncomplete: true
+  },
+  {
+    portal: "UFES MOOC",
+    sitemap: true,
+    source: "https://mooc.ufes.br/cursos/",
+    urls: [],
+    hosts: ["mooc.ufes.br"],
+    // Só /cursos/ em português; /courses/ duplica em inglês.
+    match: /mooc\.ufes\.br\/cursos\/[^/?#]+/i,
+    category: "Cursos gratuitos",
+    cert: "free",
+    description: "Curso gratuito da Universidade Federal do Espírito Santo, descoberto pelo sitemap oficial.",
+    minimumRecords: 10,
+    failOnIncomplete: true
+  }
 ];
 
 function canonicalUrl(value) {
