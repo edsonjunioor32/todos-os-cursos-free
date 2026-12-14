@@ -63426,42 +63426,6 @@
       "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
       "portal": "Khan Academy",
       "source": "https://pt.khanacademy.org/computing",
-      "title": "Using Hour Of Code In Your Classroom",
-      "url": "https://pt.khanacademy.org/computing/hour-of-code/hour-of-code-resources/hour-of-code-for-teachers/a/using-hour-of-code-in-your-classroom"
-    },
-    {
-      "category": "Tecnologia e educação",
-      "cert": "free",
-      "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
-      "portal": "Khan Academy",
-      "source": "https://pt.khanacademy.org/computing",
-      "title": "Using Hour Of Code With Your Child",
-      "url": "https://pt.khanacademy.org/computing/hour-of-code/hour-of-code-resources/hour-of-code-for-teachers/a/using-hour-of-code-with-your-child"
-    },
-    {
-      "category": "Tecnologia e educação",
-      "cert": "free",
-      "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
-      "portal": "Khan Academy",
-      "source": "https://pt.khanacademy.org/computing",
-      "title": "Hour Of Code Resources",
-      "url": "https://pt.khanacademy.org/computing/hour-of-code/hour-of-code-resources"
-    },
-    {
-      "category": "Tecnologia e educação",
-      "cert": "free",
-      "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
-      "portal": "Khan Academy",
-      "source": "https://pt.khanacademy.org/computing",
-      "title": "X5279a44ae0ab15d6:Teacher Resources",
-      "url": "https://pt.khanacademy.org/computing/intro-to-python-fundamentals/x5279a44ae0ab15d6:teacher-resources"
-    },
-    {
-      "category": "Tecnologia e educação",
-      "cert": "free",
-      "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
-      "portal": "Khan Academy",
-      "source": "https://pt.khanacademy.org/computing",
       "title": "Hour Of Code Worldwide",
       "url": "https://pt.khanacademy.org/computing/hour-of-code/hour-of-code-resources/hour-of-code-for-teachers/v/hour-of-code-worldwide"
     },
@@ -88151,6 +88115,402 @@
       "source": "https://mooc.ufes.br/cursos/",
       "title": "Ciencia De Dados Em Espacos Museologicos E Culturais I",
       "url": "https://mooc.ufes.br/cursos/ciencia-de-dados-em-espacos-museologicos-e-culturais-i"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Gestão financeira",
+      "url": "https://loja.sebrae.com.br/gest-o-financeira-1-372000026927"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Marketing digital e redes sociais",
+      "url": "https://loja.sebrae.com.br/marketing-digital-e-redes-sociais-1-372000114127"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Gestão de pessoas",
+      "url": "https://loja.sebrae.com.br/gest-o-de-pessoas-1-371440100237"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Marketing digital para sua empresa: primeiros passos",
+      "url": "https://loja.sebrae.com.br/marketing-digital-para-sua-empresa-primeiros-passos-1-372000031607"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Atendimento ao cliente",
+      "url": "https://loja.sebrae.com.br/atendimento-ao-cliente-1-372000017766"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Como definir preço de venda",
+      "url": "https://loja.sebrae.com.br/como-definir-o-preco-de-venda-1-371440103446"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Aprender a empreender",
+      "url": "https://loja.sebrae.com.br/aprender-a-empreender-1-372000001028"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Análise de resultados em marketing digital",
+      "url": "https://loja.sebrae.com.br/analise-de-resultados-em-marketing-digital-1-372000114120"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Marketing digital para sua empresa: equipe comercial",
+      "url": "https://loja.sebrae.com.br/marketing-digital-para-sua-empresa-equipe-comercial-1-372000031611"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Marketing digital para sua empresa: reforçando sua presença",
+      "url": "https://loja.sebrae.com.br/marketing-digital-para-sua-empresa-reforcando-sua-presenca-1-377235868"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Marketing digital: estratégias e aplicações para conquistar clientes",
+      "url": "https://loja.sebrae.com.br/marketing-digital-estrategias-e-praticas-para-conquistar-clientes-1-372000110038"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Customer success - Como conquistar e manter clientes",
+      "url": "https://loja.sebrae.com.br/customer-success-como-conquistar-e-manter-clientes-1-372000017996"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Passo a passo para alcançar o sucesso financeiro",
+      "url": "https://loja.sebrae.com.br/passo-a-passo-para-alcancar-o-sucesso-financeiro-1-372000019237"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Faça suas redes bombarem com o Canva",
+      "url": "https://loja.sebrae.com.br/faca-suas-redes-bombarem-com-o-canva-1-372000090794"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Neuromarketing",
+      "url": "https://loja.sebrae.com.br/neuromarketing-1-312000052125"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Marketing nas Mídias Sociais",
+      "url": "https://loja.sebrae.com.br/marketing-nas-midias-sociais-1-312000052129"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Marketing e Negociação Internacional",
+      "url": "https://loja.sebrae.com.br/marketing-e-negociac-o-internacional-1-312000051012"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Arquétipos de marca",
+      "url": "https://loja.sebrae.com.br/arquetipos-de-marca-1-372000067318"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Avaliando as vendas do seu negócio",
+      "url": "https://loja.sebrae.com.br/avaliando-as-vendas-do-seu-negocio-1-302000002226"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Comunicação no processo de vendas para pequenos negócios",
+      "url": "https://loja.sebrae.com.br/comunicac-o-no-processo-de-vendas-para-pequenos-negocios-1-372000053300"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Gestão estratégica para comércio eletrônico",
+      "url": "https://loja.sebrae.com.br/gest-o-estrategica-para-comercio-eletronico-1-372000026926"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Reforma Tributária",
+      "url": "https://loja.sebrae.com.br/reforma-tributaria-1-372000123006"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Planejamento financeiro para acesso ao crédito",
+      "url": "https://loja.sebrae.com.br/planejamento-financeiro-para-acesso-ao-credito-1-372000113579"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Para onde vai meu dinheiro?",
+      "url": "https://loja.sebrae.com.br/para-onde-vai-meu-dinheiro-1-3712431840"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Gestão Financeira - Parceria BNB",
+      "url": "https://loja.sebrae.com.br/gest-o-financeira-parceria-bnb-1-3712442929"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Estratégia financeira para o crescimento",
+      "url": "https://loja.sebrae.com.br/estrategia-financeira-para-o-crescimento-1-372000018036"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Modelagem financeira para startups",
+      "url": "https://loja.sebrae.com.br/modelagem-financeira-para-startups-1-372000019235"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Captação de recursos - DESCOMPLICA",
+      "url": "https://loja.sebrae.com.br/captac-o-de-recursos-descomplica-1-372000075989"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Controle da movimentação financeira",
+      "url": "https://loja.sebrae.com.br/controle-da-movimentac-o-financeira-1-302000002221"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Fluxo de caixa como ferramenta de gestão para o seu negócio",
+      "url": "https://loja.sebrae.com.br/fluxo-de-caixa-como-ferramenta-de-gest-o-para-o-seu-negocio-1-302000001660"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Renegociação de dívidas",
+      "url": "https://loja.sebrae.com.br/renegociac-o-de-dividas-1-372000069343"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Fluxo de Caixa para Beleza",
+      "url": "https://loja.sebrae.com.br/fluxo-de-caixa-para-beleza-1-372000069340"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Fluxo de caixa para moda",
+      "url": "https://loja.sebrae.com.br/fluxo-de-caixa-para-moda-1-372000069339"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Preço de vendas para beleza",
+      "url": "https://loja.sebrae.com.br/preco-de-vendas-para-beleza-1-372000069337"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Preço de vendas para alimentação fora do lar",
+      "url": "https://loja.sebrae.com.br/preco-de-vendas-para-alimentac-o-fora-do-lar-1-372000069338"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Preço de vendas para moda",
+      "url": "https://loja.sebrae.com.br/preco-de-vendas-para-moda-1-372000069336"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Custos para produzir no campo",
+      "url": "https://loja.sebrae.com.br/custos-para-produzir-no-campo-1-372000026895"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Educação financeira empresarial",
+      "url": "https://loja.sebrae.com.br/educac-o-financeira-empresarial-1-372000018001"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Microcrédito consciente",
+      "url": "https://loja.sebrae.com.br/microcredito-consciente-1-372000027024"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Gestão empresarial para os desafios do mercado audiovisual",
+      "url": "https://loja.sebrae.com.br/gest-o-empresarial-para-os-desafios-do-mercado-audiovisual-1-372000022394"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Favela é potência, bora decolar!",
+      "url": "https://loja.sebrae.com.br/favela-e-potencia-bora-decolar-1-372000110039"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Professor Empreendedor - ISECENSA",
+      "url": "https://loja.sebrae.com.br/professor-empreendedor-isecensa-1-372000112431"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Trilha Games - Starter",
+      "url": "https://loja.sebrae.com.br/trilha-games-starter-1-372000119588"
+    },
+    {
+      "category": "Cursos gratuitos",
+      "cert": "free",
+      "description": "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+      "portal": "Sebrae",
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+      "title": "Quero ser um franqueado",
+      "url": "https://loja.sebrae.com.br/quero-ser-um-franqueado-1-372000086225"
     }
   ],
   "coverage": {
@@ -88159,9 +88519,9 @@
     "Escola Virtual": "46 cursos encontrados; 61 mantidos no catálogo.",
     "FGV": "226 cursos encontrados; 229 mantidos no catálogo.",
     "Harvard": "421 cursos encontrados; 424 mantidos no catálogo.",
-    "Santander Open Academy": "296 cursos encontrados; 359 mantidos no catálogo.",
+    "Santander Open Academy": "297 cursos encontrados; 359 mantidos no catálogo.",
     "Nação Fluente": "1 cursos mantidos no catálogo.",
-    "Senar EAD": "215 cursos encontrados; 257 mantidos no catálogo. Fonte reportou 256.",
+    "Senar EAD": "72 cursos encontrados; 257 mantidos no catálogo. Fonte reportou 256.",
     "Sebrae Paraíba": "287 cursos encontrados; 297 mantidos no catálogo.",
     "UEMP": "15 cursos encontrados; 19 mantidos no catálogo.",
     "MEC Idiomas": "1 cursos mantidos no catálogo.",
@@ -88176,7 +88536,7 @@
     "LÚMINA UFRGS": "120 cursos encontrados; 120 mantidos no catálogo.",
     "e-Aulas USP": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado.",
     "Life Global": "12 cursos encontrados; 12 mantidos no catálogo.",
-    "Khan Academy": "409 cursos encontrados; 419 mantidos no catálogo.",
+    "Khan Academy": "303 cursos encontrados; 415 mantidos no catálogo.",
     "Escola Virtual Gov": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado.",
     "IBM SkillsBuild": "226 cursos encontrados; 227 mantidos no catálogo.",
     "Microsoft Learn": "60 cursos encontrados; 173 mantidos no catálogo.",
@@ -88191,12 +88551,12 @@
     "RD Station University": "52 cursos encontrados; 58 mantidos no catálogo.",
     "Eu Capacito": "273 cursos encontrados; 273 mantidos no catálogo.",
     "UNA-SUS": "35 cursos encontrados; 35 mantidos no catálogo.",
-    "ENAP": "911 cursos encontrados; 959 mantidos no catálogo. Fonte reportou 911.",
+    "ENAP": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado.",
     "Kultivi": "294 cursos encontrados; 294 mantidos no catálogo.",
     "DIO": "37 cursos encontrados; 37 mantidos no catálogo.",
     "HubSpot Academy": "75 cursos encontrados; 75 mantidos no catálogo.",
     "UFES MOOC": "29 cursos encontrados; 29 mantidos no catálogo.",
-    "Sebrae": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado.",
+    "Sebrae": "44 cursos encontrados; 44 mantidos no catálogo.",
     "Unicamp MOOCs": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado.",
     "AVASUS": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado."
   },
@@ -88366,10 +88726,6 @@
     {
       "portal": "Unicamp MOOCs",
       "url": "https://moocs.ggte.unicamp.br/courses"
-    },
-    {
-      "portal": "AVASUS",
-      "url": "https://avasus.ufrn.br/local/avasus3/cursos.php"
     }
   ],
   "pendingSources": [
@@ -88388,21 +88744,9 @@
   ],
   "degradedSources": [
     {
-      "portal": "Sebrae",
-      "reasons": [
-        "encontrados 0, mínimo esperado 20"
-      ]
-    },
-    {
       "portal": "Unicamp MOOCs",
       "reasons": [
         "encontrados 0, mínimo esperado 3"
-      ]
-    },
-    {
-      "portal": "AVASUS",
-      "reasons": [
-        "encontrados 0, mínimo esperado 10"
       ]
     }
   ]
