@@ -49,7 +49,7 @@
         <div class="hero-actions"><a class="primary-button" href="#catalogo">Explorar cursos <span aria-hidden="true">↓</span></a><span class="hero-note">Links para as plataformas originais</span></div>
       </div>
       <div class="stats-grid" aria-label="Resumo do catálogo">
-        <article class="stat-card"><span class="stat-icon stat-green" aria-hidden="true">↗</span><div><strong>18</strong><span>fontes reunidas</span></div></article>
+        <article class="stat-card"><span class="stat-icon stat-green" aria-hidden="true">↗</span><div><strong id="sourcesCount">—</strong><span>fontes reunidas</span></div></article>
         <article class="stat-card"><span class="stat-icon stat-blue" aria-hidden="true">◫</span><div><strong>100%</strong><span>acesso externo</span></div></article>
         <article class="stat-card"><span class="stat-icon stat-gold" aria-hidden="true">✓</span><div><strong>Grátis*</strong><span>ofertas selecionadas</span></div></article>
       </div>
@@ -76,6 +76,7 @@
       <section class="results-panel" aria-label="Resultados dos cursos">
         <div class="results-toolbar"><div><span class="results-label">RESULTADOS</span><strong id="resultsSummary">Carregando catálogo…</strong></div><label class="sort-control" for="sortCourses"><span>Ordenar</span><select id="sortCourses"><option value="featured">Mais relevantes</option><option value="az">A–Z</option><option value="category">Categoria</option></select></label></div>
         <div class="course-grid" id="courseGrid"></div>
+        <button class="load-more" id="loadMore" type="button" hidden>Mostrar mais cursos</button>
         <div class="empty-state" id="emptyState" hidden><span aria-hidden="true">⌕</span><h3>Nenhum curso encontrado</h3><p>Tente mudar os filtros ou pesquisar por outro termo.</p><button class="clear-filters" type="button" data-clear>Limpar filtros</button></div>
       </section>
     </div>
