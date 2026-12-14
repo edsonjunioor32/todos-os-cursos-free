@@ -1,0 +1,9 @@
+# Artefato de publicação do GitHub Pages (gerado pelo workflow)
+_site/
+
+# Dependências locais do coletor (Playwright é instalado sem lockfile no CI)
+node_modules/
+
+# Sistema operacional e logs
+.DS_Store
+*.log
