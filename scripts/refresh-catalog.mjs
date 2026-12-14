@@ -9,6 +9,12 @@ const today = new Intl.DateTimeFormat("en-CA", {
   day: "2-digit"
 }).format(new Date());
 
+// Nenhuma requisição pode pendurar a coleta inteira: teto de 30s por fetch.
+const FETCH_TIMEOUT_MS = 30000;
+function fetchWithTimeout(url, options = {}) {
+  return fetch(url, { ...options, signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
+}
+
 const PAGINATION_PATTERN =
   /(?:[?&](?:page|pagina|p|offset|start)=\d+|\/(?:page|pagina)\/\d+)/i;
 
@@ -41,15 +47,23 @@ function parseCsvLine(line) {
   return fields;
 }
 
-const euCapacitoStaticCourses = (await fs.readFile(euCapacitoCsvPath, "utf8"))
-  .split(/\r?\n/)
-  .filter((line) => line.trim())
-  .slice(1)
-  .map((line) => {
-    const [, title, category, , url] = parseCsvLine(line);
-    return { title, category, url };
-  })
-  .filter((course) => course.title && course.url);
+let euCapacitoStaticCourses = [];
+try {
+  euCapacitoStaticCourses = (await fs.readFile(euCapacitoCsvPath, "utf8"))
+    .split(/\r?\n/)
+    .filter((line) => line.trim())
+    .slice(1)
+    .map((line) => {
+      const [, title, category, , url] = parseCsvLine(line);
+      return { title, category, url };
+    })
+    .filter((course) => course.title && course.url);
+} catch (error) {
+  console.warn(
+    "Eu Capacito: CSV ilegível, seguindo sem a lista estática: " +
+      (error instanceof Error ? error.message : String(error))
+  );
+}
 
 // Catálogos com acesso HTTP estruturado usam a fonte oficial antes do fallback visual.
 const CATALOGS = [
@@ -124,17 +138,6 @@ const CATALOGS = [
     category: "Cursos gratuitos",
     cert: "free",
     description: "Curso gratuito do Senar EAD.",
-    maxPages: 12
-  },
-  {
-    portal: "Sebrae Paraíba",
-    source: "https://pb.loja.sebrae.com.br/cursos/cursos-online",
-    urls: ["https://pb.loja.sebrae.com.br/cursos/cursos-online"],
-    hosts: ["pb.loja.sebrae.com.br"],
-    match: /pb\.loja\.sebrae\.com\.br\/[^/?#]+-\d{8,}(?:[/?#]|$)/i,
-    category: "Cursos gratuitos",
-    cert: "free",
-    description: "Curso gratuito localizado no catálogo do Sebrae Paraíba.",
     maxPages: 12
   },
   {
@@ -1319,7 +1322,7 @@ async function collectHttpPortal(config) {
       let response;
       let products;
       try {
-        response = await fetch(requestUrl, {
+        response = await fetchWithTimeout(requestUrl, {
           headers: {
             ...requestHeaders,
             accept: "application/json,text/plain,*/*",
@@ -1444,7 +1447,7 @@ async function collectHttpPortal(config) {
       visited.add(catalogUrl);
 
       try {
-        const response = await fetch(catalogUrl, {
+        const response = await fetchWithTimeout(catalogUrl, {
           headers: requestHeaders,
           redirect: "follow"
         });
@@ -1564,7 +1567,7 @@ async function collectHttpPortal(config) {
 
   if (config.httpExportUrl) {
     try {
-      const response = await fetch(config.httpExportUrl, {
+      const response = await fetchWithTimeout(config.httpExportUrl, {
         headers: {
           ...requestHeaders,
           accept: "text/csv,text/plain,*/*"
@@ -1636,7 +1639,7 @@ async function collectHttpPortal(config) {
       for (let attempt = 0; attempt < 3 && !html; attempt += 1) {
         const requestUrl = requestUrls[attempt % requestUrls.length];
         try {
-          const response = await fetch(requestUrl, {
+          const response = await fetchWithTimeout(requestUrl, {
             headers: requestHeaders,
             redirect: "follow"
           });
@@ -2090,6 +2093,7 @@ for (const course of previousCourses) {
 const browser = await chromium.launch({ headless: true });
 const mergedByPortal = new Map();
 const stats = [];
+const degradedSources = [];
 let successfulCatalogs = 0;
 
 try {
@@ -2120,20 +2124,43 @@ try {
       continue;
     }
 
-    const result = await collectPortal(browser, config);
-    const validation = validateCollectedResult(result, config);
-    const merged = mergePortalCourses(
-      previous,
-      result.records,
-      config,
-      validation
-    );
+    // Degradação graciosa: um portal que falha (validação ou exceção)
+    // preserva o catálogo anterior dele e a coleta segue para os demais.
+    // A falha fica registrada em degradedSources e no log, sem derrubar
+    // a atualização dos outros portais.
+    let result;
+    let validation;
+    let merged;
+    try {
+      result = await collectPortal(browser, config);
+      validation = validateCollectedResult(result, config);
+      merged = mergePortalCourses(previous, result.records, config, validation);
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      console.warn(config.portal + ": coleta falhou, anterior preservado: " + message);
+      degradedSources.push({ portal: config.portal, reasons: [message] });
+      merged = mergePortalCourses(previous, [], config, {
+        valid: false,
+        reasons: [message]
+      });
+      mergedByPortal.set(config.portal, merged.courses);
+      stats.push({
+        portal: config.portal,
+        status: merged.status,
+        discovered: 0,
+        total: merged.courses.length,
+        validation: [message],
+        errors: [message]
+      });
+      continue;
+    }
 
     if (!validation.valid && config.failOnIncomplete) {
-      throw new Error(
-        config.portal + " não passou na validação de cobertura: " +
-          validation.reasons.join("; ")
+      console.warn(
+        config.portal + " não passou na validação de cobertura (" +
+          validation.reasons.join("; ") + "); anterior preservado, coleta segue."
       );
+      degradedSources.push({ portal: config.portal, reasons: validation.reasons });
     }
 
     mergedByPortal.set(config.portal, merged.courses);
@@ -2147,6 +2174,10 @@ try {
       validation: validation.reasons,
       errors: result.errors
     });
+    console.log(
+      config.portal + ": " + merged.status +
+        ", encontrados=" + merged.discovered + ", total=" + merged.courses.length
+    );
 
     if (result.records.length > 0 && validation.valid) {
       successfulCatalogs += 1;
@@ -2223,10 +2254,35 @@ const pendingSources = CATALOGS
   .filter(({ enabled, pendingReview }) => enabled === false && pendingReview)
   .map(({ portal, source }) => ({ portal, url: source }));
 
+// Guardas globais: nunca publicar um catálogo drasticamente menor que o
+// anterior, nem fingir atualização quando a maioria dos portais falhou.
+// Falhar aqui dispara o alerta de issue do workflow, sem escrever nada.
+const enabledDynamic = CATALOGS.filter(
+  (config) => config.enabled !== false && config.match
+).length;
+if (degradedSources.length > enabledDynamic / 2) {
+  console.error(
+    degradedSources.length + " de " + enabledDynamic +
+      " portais dinâmicos degradaram; abortando sem publicar."
+  );
+  process.exit(1);
+}
+if (
+  previousCourses.length > 0 &&
+  deduplicated.length < previousCourses.length * 0.5
+) {
+  console.error(
+    "Catálogo encolheria de " + previousCourses.length + " para " +
+      deduplicated.length + " cursos; abortando sem publicar."
+  );
+  process.exit(1);
+}
+
 const updatedCatalog = {
   ...catalog,
   generatedAt: today,
   coverage,
+  degradedSources,
   pendingSources,
   sources: CATALOGS.filter(({ enabled }) => enabled !== false).map(({ portal, source }) => ({ portal, url: source })),
   courses: deduplicated
