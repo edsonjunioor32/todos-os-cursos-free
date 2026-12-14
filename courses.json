@@ -28851,6 +28851,15 @@
       "url": "https://www.coursera.org/learn/packt-introduction-to-foundation-models-framework-mwv9t"
     },
     {
+      "category": "Cursos gratuitos",
+      "cert": "maybe",
+      "description": "Curso listado na busca gratuita da Coursera; condições de certificado podem variar.",
+      "portal": "Coursera",
+      "source": "https://www.coursera.org/courses?query=free",
+      "title": "Algorithms, Part II",
+      "url": "https://www.coursera.org/learn/algorithms-part2"
+    },
+    {
       "category": "Idiomas",
       "cert": "maybe",
       "description": "Curso gratuito de introdução ao português.",
@@ -60843,24 +60852,6 @@
       "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
       "portal": "Khan Academy",
       "source": "https://pt.khanacademy.org/computing",
-      "title": "Using Hour Of Code In Your Classroom",
-      "url": "https://pt.khanacademy.org/computing/hour-of-code/hour-of-code-resources/hour-of-code-for-teachers/a/using-hour-of-code-in-your-classroom"
-    },
-    {
-      "category": "Tecnologia e educação",
-      "cert": "free",
-      "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
-      "portal": "Khan Academy",
-      "source": "https://pt.khanacademy.org/computing",
-      "title": "Using Hour Of Code With Your Child",
-      "url": "https://pt.khanacademy.org/computing/hour-of-code/hour-of-code-resources/hour-of-code-for-teachers/a/using-hour-of-code-with-your-child"
-    },
-    {
-      "category": "Tecnologia e educação",
-      "cert": "free",
-      "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
-      "portal": "Khan Academy",
-      "source": "https://pt.khanacademy.org/computing",
       "title": "Review Object Oriented Design",
       "url": "https://pt.khanacademy.org/computing/computer-programming/programming/object-oriented/a/review-object-oriented-design"
     },
@@ -63237,15 +63228,6 @@
       "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
       "portal": "Khan Academy",
       "source": "https://pt.khanacademy.org/computing",
-      "title": "Hour Of Code Resources",
-      "url": "https://pt.khanacademy.org/computing/hour-of-code/hour-of-code-resources"
-    },
-    {
-      "category": "Tecnologia e educação",
-      "cert": "free",
-      "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
-      "portal": "Khan Academy",
-      "source": "https://pt.khanacademy.org/computing",
       "title": "Sql Documentation",
       "url": "https://pt.khanacademy.org/computing/computer-programming/sql-documentation"
     },
@@ -63266,15 +63248,6 @@
       "source": "https://pt.khanacademy.org/computing",
       "title": "Webpage Documentation",
       "url": "https://pt.khanacademy.org/computing/computer-programming/webpage-documentation"
-    },
-    {
-      "category": "Tecnologia e educação",
-      "cert": "free",
-      "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
-      "portal": "Khan Academy",
-      "source": "https://pt.khanacademy.org/computing",
-      "title": "X5279a44ae0ab15d6:Teacher Resources",
-      "url": "https://pt.khanacademy.org/computing/intro-to-python-fundamentals/x5279a44ae0ab15d6:teacher-resources"
     },
     {
       "category": "Tecnologia e educação",
@@ -63446,6 +63419,42 @@
       "source": "https://pt.khanacademy.org/computing",
       "title": "Programming Intro",
       "url": "https://pt.khanacademy.org/computing/computer-programming/programming/intro-to-programming/v/programming-intro"
+    },
+    {
+      "category": "Tecnologia e educação",
+      "cert": "free",
+      "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
+      "portal": "Khan Academy",
+      "source": "https://pt.khanacademy.org/computing",
+      "title": "Using Hour Of Code In Your Classroom",
+      "url": "https://pt.khanacademy.org/computing/hour-of-code/hour-of-code-resources/hour-of-code-for-teachers/a/using-hour-of-code-in-your-classroom"
+    },
+    {
+      "category": "Tecnologia e educação",
+      "cert": "free",
+      "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
+      "portal": "Khan Academy",
+      "source": "https://pt.khanacademy.org/computing",
+      "title": "Using Hour Of Code With Your Child",
+      "url": "https://pt.khanacademy.org/computing/hour-of-code/hour-of-code-resources/hour-of-code-for-teachers/a/using-hour-of-code-with-your-child"
+    },
+    {
+      "category": "Tecnologia e educação",
+      "cert": "free",
+      "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
+      "portal": "Khan Academy",
+      "source": "https://pt.khanacademy.org/computing",
+      "title": "Hour Of Code Resources",
+      "url": "https://pt.khanacademy.org/computing/hour-of-code/hour-of-code-resources"
+    },
+    {
+      "category": "Tecnologia e educação",
+      "cert": "free",
+      "description": "Curso e conteúdo formativo gratuito da Khan Academy em português.",
+      "portal": "Khan Academy",
+      "source": "https://pt.khanacademy.org/computing",
+      "title": "X5279a44ae0ab15d6:Teacher Resources",
+      "url": "https://pt.khanacademy.org/computing/intro-to-python-fundamentals/x5279a44ae0ab15d6:teacher-resources"
     },
     {
       "category": "Tecnologia e educação",
@@ -63678,7 +63687,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Seu Futuro no Desenvolvimento Web: O Panorama de Emprego Sobre esta atividade de aprendizado Job Analysis Career Decision Making 1 a 3 horas Intermediário",
+      "title": "Seu Futuro no Desenvolvimento Web: O Panorama de Emprego Sobre esta atividade de aprendizado Teamwork Career Decision Making 1 a 3 horas Intermediário",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058943?lang=pt-br"
     },
     {
@@ -63813,7 +63822,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Fundamentos do Desenvolvimento Web Sobre esta atividade de aprendizado Machine Operation Front End Software Engineering 1 a 3 horas Intermediário",
+      "title": "Fundamentos do Desenvolvimento Web Sobre esta atividade de aprendizado Machine Operation Programming Language 1 a 3 horas Intermediário",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058937?lang=pt-br"
     },
     {
@@ -63876,7 +63885,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Introdução ao HTML e CSS Sobre esta atividade de aprendizado Cascading Style Sheets CSS HTML 1 a 3 horas Intermediário",
+      "title": "Introdução ao HTML e CSS Sobre esta atividade de aprendizado HTML Information Management 1 a 3 horas Intermediário",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058939?lang=pt-br"
     },
     {
@@ -63903,7 +63912,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Explorando os aspectos básicos do gerenciamento de projeto Bem-vindo ao mundo do gerenciamento de projeto: o que é, como funciona e por que é importante! Project Management Stak...",
+      "title": "Explorando os aspectos básicos do gerenciamento de projeto Bem-vindo ao mundo do gerenciamento de projeto: o que é, como funciona e por que é importante! Stakeholder Analysis Pr...",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3826383?lang=pt-br"
     },
     {
@@ -63993,7 +64002,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Desenvolva uma IA mais inteligente com embeddings Desenvolva uma IA mais inteligente com embeddings Search Engine Algorithms VectorCAST 3 a 10 horas Avançado",
+      "title": "Desenvolva uma IA mais inteligente com embeddings Desenvolva uma IA mais inteligente com embeddings Text Annotation Search Engine Algorithms 3 a 10 horas Avançado",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3947353?lang=pt-br"
     },
     {
@@ -64092,7 +64101,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Teste e Implementação de Website Sobre esta atividade de aprendizado Feature Films Software Testing 1 a 3 horas Intermediário",
+      "title": "Teste e Implementação de Website Sobre esta atividade de aprendizado Cloud Computing DevOps 1 a 3 horas Intermediário",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058941?lang=pt-br"
     },
     {
@@ -64101,7 +64110,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Dando Sentido aos Dados Selecione Ir para atividade para abrir o conteúdo! Data Analysis Work Ethic 1 a 3 horas Fundamental",
+      "title": "Dando Sentido aos Dados Selecione Ir para atividade para abrir o conteúdo! Decision Making Data Visualization 1 a 3 horas Fundamental",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4065068?lang=pt-br"
     },
     {
@@ -64371,7 +64380,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Dando Vida a Websites com JavaScript Sobre esta atividade de aprendizado Python Event Planning 1 a 3 horas Intermediário",
+      "title": "Dando Vida a Websites com JavaScript Sobre esta atividade de aprendizado HTML Written Communication 1 a 3 horas Intermediário",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058940?lang=pt-br"
     },
     {
@@ -64785,7 +64794,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Desenvolva uma Página da Web de Lista de Tarefas Interativa Sobre esta atividade de aprendizado Cascading Style Sheets CSS CSS Design 1 a 3 horas Intermediário",
+      "title": "Desenvolva uma Página da Web de Lista de Tarefas Interativa Sobre esta atividade de aprendizado HTML JavaScript 1 a 3 horas Intermediário",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058942?lang=pt-br"
     },
     {
@@ -64875,7 +64884,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Desenvolvendo Sites para a Web Sobre esta atividade de aprendizado HTML5 CSS 1 a 3 horas Intermediário",
+      "title": "Desenvolvendo Sites para a Web Sobre esta atividade de aprendizado Agile Methodology HTML 1 a 3 horas Intermediário",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058938?lang=pt-br"
     },
     {
@@ -65190,7 +65199,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Desenvolva uma IA mais inteligente com embeddings Desenvolva uma IA mais inteligente com embeddings Search Engine Algorithms VectorCAST 3 a 10 horas Avançado",
+      "title": "Desenvolva uma IA mais inteligente com embeddings Desenvolva uma IA mais inteligente com embeddings Text Annotation Search Engine Algorithms 3 a 10 horas Avançado",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3947353?ngo-id=0302&lang=pt-br"
     },
     {
@@ -65424,7 +65433,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Solução de problemas e pensamento crítico Grandes profissionais não apenas reagem aos problemas; eles os resolvem com clareza e criatividade. Decision Making Problem Solving 1 a...",
+      "title": "Solução de problemas e pensamento crítico Grandes profissionais não apenas reagem aos problemas; eles os resolvem com clareza e criatividade. Problem Solving Critical Thinking 1...",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3953916?lang=pt-br"
     },
     {
@@ -65442,7 +65451,7 @@
       "description": "Curso ou atividade gratuita do catálogo IBM SkillsBuild em português.",
       "portal": "IBM SkillsBuild",
       "source": "https://skillsbuild.org/pt-br/learning-catalog?languages=pt-br",
-      "title": "Comunicação interpessoal e no ambiente de trabalho Comunicação clara e respeitosa é essencial para construir relacionamentos e lidar com ambientes de trabalho complexos. Emotion...",
+      "title": "Comunicação interpessoal e no ambiente de trabalho Comunicação clara e respeitosa é essencial para construir relacionamentos e lidar com ambientes de trabalho complexos. Interpe...",
       "url": "https://skills.yourlearning.ibm.com/activity/ALM-COURSE_3953914?lang=pt-br"
     },
     {
@@ -67037,6 +67046,24 @@
       "source": "https://learn.microsoft.com/pt-br/training/browse/",
       "title": "Selecione um conjunto de parâmetros ML-DSA em uma implantação do Active Directory Certificate Services",
       "url": "https://learn.microsoft.com/pt-br/training/modules/certificate-services-post-quantum-certificate-chain"
+    },
+    {
+      "category": "Tecnologia",
+      "cert": "maybe",
+      "description": "Módulo ou roteiro gratuito do Microsoft Learn em português.",
+      "portal": "Microsoft Learn",
+      "source": "https://learn.microsoft.com/pt-br/training/browse/",
+      "title": "Usar o Azure Functions com o Dynamics 365 Business Central",
+      "url": "https://learn.microsoft.com/pt-br/training/modules/use-azure-functions"
+    },
+    {
+      "category": "Tecnologia",
+      "cert": "maybe",
+      "description": "Módulo ou roteiro gratuito do Microsoft Learn em português.",
+      "portal": "Microsoft Learn",
+      "source": "https://learn.microsoft.com/pt-br/training/browse/",
+      "title": "Enviar e receber documentos eletrônicos no Dynamics 365 Business Central",
+      "url": "https://learn.microsoft.com/pt-br/training/modules/electronic-documents-dynamics-365-business-central"
     },
     {
       "category": "Gestão de pessoas",
@@ -88134,14 +88161,14 @@
     "Harvard": "421 cursos encontrados; 424 mantidos no catálogo.",
     "Santander Open Academy": "296 cursos encontrados; 359 mantidos no catálogo.",
     "Nação Fluente": "1 cursos mantidos no catálogo.",
-    "Senar EAD": "254 cursos encontrados; 257 mantidos no catálogo. Fonte reportou 256.",
+    "Senar EAD": "215 cursos encontrados; 257 mantidos no catálogo. Fonte reportou 256.",
     "Sebrae Paraíba": "287 cursos encontrados; 297 mantidos no catálogo.",
     "UEMP": "15 cursos encontrados; 19 mantidos no catálogo.",
     "MEC Idiomas": "1 cursos mantidos no catálogo.",
     "HCX FMUSP": "632 cursos encontrados; 632 mantidos no catálogo.",
     "Prime Cursos": "597 cursos encontrados; 599 mantidos no catálogo.",
     "Senac EAD": "21 cursos encontrados; 108 mantidos no catálogo.",
-    "Coursera": "83 cursos encontrados; 181 mantidos no catálogo.",
+    "Coursera": "79 cursos encontrados; 182 mantidos no catálogo.",
     "Udemy": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado.",
     "Fundação Itaú Autoformativos": "174 cursos encontrados; 342 mantidos no catálogo.",
     "Fundação Itaú Mediados": "24 cursos encontrados; 46 mantidos no catálogo.",
@@ -88149,10 +88176,10 @@
     "LÚMINA UFRGS": "120 cursos encontrados; 120 mantidos no catálogo.",
     "e-Aulas USP": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado.",
     "Life Global": "12 cursos encontrados; 12 mantidos no catálogo.",
-    "Khan Academy": "419 cursos encontrados; 419 mantidos no catálogo.",
+    "Khan Academy": "409 cursos encontrados; 419 mantidos no catálogo.",
     "Escola Virtual Gov": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado.",
     "IBM SkillsBuild": "226 cursos encontrados; 227 mantidos no catálogo.",
-    "Microsoft Learn": "60 cursos encontrados; 171 mantidos no catálogo.",
+    "Microsoft Learn": "60 cursos encontrados; 173 mantidos no catálogo.",
     "Escola de Pessoas": "95 cursos encontrados; 122 mantidos no catálogo.",
     "Cisco CiberEducação": "1 cursos encontrados; 1 mantidos no catálogo.",
     "PUCRS Online": "45 cursos encontrados; 45 mantidos no catálogo.",
@@ -88168,7 +88195,10 @@
     "Kultivi": "294 cursos encontrados; 294 mantidos no catálogo.",
     "DIO": "37 cursos encontrados; 37 mantidos no catálogo.",
     "HubSpot Academy": "75 cursos encontrados; 75 mantidos no catálogo.",
-    "UFES MOOC": "29 cursos encontrados; 29 mantidos no catálogo."
+    "UFES MOOC": "29 cursos encontrados; 29 mantidos no catálogo.",
+    "Sebrae": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado.",
+    "Unicamp MOOCs": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado.",
+    "AVASUS": "Atualização bloqueada por cobertura incompleta; catálogo anterior preservado."
   },
   "generatedAt": "2026-12-14",
   "note": "Snapshot inicial construído a partir dos catálogos oficiais; cada cartão aponta para a página original do curso.",
@@ -88328,6 +88358,18 @@
     {
       "portal": "UFES MOOC",
       "url": "https://mooc.ufes.br/cursos/"
+    },
+    {
+      "portal": "Sebrae",
+      "url": "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1"
+    },
+    {
+      "portal": "Unicamp MOOCs",
+      "url": "https://moocs.ggte.unicamp.br/courses"
+    },
+    {
+      "portal": "AVASUS",
+      "url": "https://avasus.ufrn.br/local/avasus3/cursos.php"
     }
   ],
   "pendingSources": [
@@ -88344,5 +88386,24 @@
       "url": "https://eaulas.usp.br/portal/profession.action?profession=Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+e+Inform%C3%A1tica"
     }
   ],
-  "degradedSources": []
+  "degradedSources": [
+    {
+      "portal": "Sebrae",
+      "reasons": [
+        "encontrados 0, mínimo esperado 20"
+      ]
+    },
+    {
+      "portal": "Unicamp MOOCs",
+      "reasons": [
+        "encontrados 0, mínimo esperado 3"
+      ]
+    },
+    {
+      "portal": "AVASUS",
+      "reasons": [
+        "encontrados 0, mínimo esperado 10"
+      ]
+    }
+  ]
 }
