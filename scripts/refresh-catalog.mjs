@@ -960,7 +960,7 @@ const CATALOGS = [
     category: "Cursos gratuitos",
     cert: "free",
     description: "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
-    httpOnly: true,
+    waitMs: 3000,
     maxPages: 20,
     minimumRecords: 20,
     failOnIncomplete: true
@@ -974,23 +974,9 @@ const CATALOGS = [
     category: "Cursos gratuitos",
     cert: "check",
     description: "Curso aberto e gratuito da Unicamp (MOOC).",
-    httpOnly: true,
+    waitMs: 3000,
     maxPages: 5,
     minimumRecords: 3,
-    failOnIncomplete: true
-  },
-  {
-    portal: "AVASUS",
-    source: "https://avasus.ufrn.br/local/avasus3/cursos.php",
-    urls: ["https://avasus.ufrn.br/local/avasus3/cursos.php"],
-    hosts: ["avasus.ufrn.br"],
-    match: /avasus\.ufrn\.br\/course\/view\.php\?id=\d+/i,
-    category: "Saúde",
-    cert: "free",
-    description: "Curso gratuito do AVASUS (UFRN), voltado à saúde e ao SUS.",
-    maxPages: 5,
-    waitMs: 3000,
-    minimumRecords: 10,
     failOnIncomplete: true
   }
 ];
