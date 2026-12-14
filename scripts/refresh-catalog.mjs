@@ -949,6 +949,49 @@ const CATALOGS = [
     description: "Curso gratuito da Universidade Federal do Espírito Santo, descoberto pelo sitemap oficial.",
     minimumRecords: 10,
     failOnIncomplete: true
+  },
+  {
+    portal: "Sebrae",
+    source: "https://loja.sebrae.com.br/cursos/cursos-online?price=0--1",
+    urls: ["https://loja.sebrae.com.br/cursos/cursos-online?price=0--1"],
+    hosts: ["loja.sebrae.com.br"],
+    // Filtro de gratuidade na fonte: price=0--1 (mesmo princípio do Sebrae PB).
+    match: /loja\.sebrae\.com\.br\/[^/?#]+-\d{8,}(?:[/?#]|$)/i,
+    category: "Cursos gratuitos",
+    cert: "free",
+    description: "Curso online gratuito do Sebrae nacional, localizado no catálogo filtrado por preço zero.",
+    httpOnly: true,
+    maxPages: 20,
+    minimumRecords: 20,
+    failOnIncomplete: true
+  },
+  {
+    portal: "Unicamp MOOCs",
+    source: "https://moocs.ggte.unicamp.br/courses",
+    urls: ["https://moocs.ggte.unicamp.br/courses"],
+    hosts: ["moocs.ggte.unicamp.br"],
+    match: /moocs\.ggte\.unicamp\.br\/course\/[^/?#]+\/intro/i,
+    category: "Cursos gratuitos",
+    cert: "check",
+    description: "Curso aberto e gratuito da Unicamp (MOOC).",
+    httpOnly: true,
+    maxPages: 5,
+    minimumRecords: 3,
+    failOnIncomplete: true
+  },
+  {
+    portal: "AVASUS",
+    source: "https://avasus.ufrn.br/local/avasus3/cursos.php",
+    urls: ["https://avasus.ufrn.br/local/avasus3/cursos.php"],
+    hosts: ["avasus.ufrn.br"],
+    match: /avasus\.ufrn\.br\/course\/view\.php\?id=\d+/i,
+    category: "Saúde",
+    cert: "free",
+    description: "Curso gratuito do AVASUS (UFRN), voltado à saúde e ao SUS.",
+    maxPages: 5,
+    waitMs: 3000,
+    minimumRecords: 10,
+    failOnIncomplete: true
   }
 ];
 
