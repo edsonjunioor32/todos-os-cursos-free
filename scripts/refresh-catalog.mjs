@@ -202,6 +202,7 @@ const CATALOGS = [
   },
   {
     portal: "HCX FMUSP",
+    sitemap: true,
     source: "https://ensino.hcxfmusp.org.br/online/cursos/ead/gratuitos",
     urls: ["https://ensino.hcxfmusp.org.br/online/cursos/ead/gratuitos"],
     hosts: ["ensino.hcxfmusp.org.br"],
@@ -213,6 +214,7 @@ const CATALOGS = [
   },
   {
     portal: "Prime Cursos",
+    sitemap: true,
     source: "https://www.primecursos.com.br/",
     urls: ["https://www.primecursos.com.br/"],
     hosts: ["www.primecursos.com.br"],
@@ -360,6 +362,7 @@ const CATALOGS = [
   },
   {
     portal: "Sebrae Paraíba",
+    sitemap: true,
     source: "https://pb.loja.sebrae.com.br/cursos/cursos-online?price=0--1",
     urls: ["https://pb.loja.sebrae.com.br/cursos/cursos-online?price=0--1"],
     hosts: ["pb.loja.sebrae.com.br"],
@@ -384,59 +387,16 @@ const CATALOGS = [
   },
   {
     portal: "RD Station University",
+    sitemap: true,
     source: "https://university.rdstation.com/cursos",
     urls: [],
     hosts: ["university.rdstation.com"],
+    match: /university\.rdstation\.com\/course\/[^/?#]+/i,
     category: "Cursos gratuitos",
     cert: "check",
-    description: "Curso gratuito da Universidade RD Station; catálogo baseado nos links oficiais fornecidos.",
-    staticCourses: [
-      { title: "Além do Marketing — Versão Pocket", url: "https://university.rdstation.com/course/rdcrmavancadopocket" },
-      { title: "Tendências 2027", url: "https://university.rdstation.com/course/tendencias-marketing-vendas-atendimento" },
-      { title: "RD Conversas Avançado para Agências", url: "https://university.rdstation.com/course/rd-conversas-avancado-para-parceiros" },
-      { title: "Aceleração de Vendas Digitais", url: "https://university.rdstation.com/course/evento-aceleracao-vendas-digitais" },
-      { title: "Como Escalar Vendas nos Marketplaces", url: "https://university.rdstation.com/course/curso-escalar-vendas-marketplaces" },
-      { title: "Rotina de Alta Performance para Vendas", url: "https://university.rdstation.com/course/curso-rotina-alta-performance-vendedores" },
-      { title: "Além do Marketing com RD CRM", url: "https://university.rdstation.com/course/alem-do-marketing-crm-avancado" },
-      { title: "Tutorial: Jornada de Compra", url: "https://university.rdstation.com/course/tutorial-jornada-de-compra" },
-      { title: "Tutorial: Criar conteúdo com IA", url: "https://university.rdstation.com/course/tutorial-criar-conteudo-com-ia" },
-      { title: "Tutorial: Como criar Personas", url: "https://university.rdstation.com/course/tutorial-como-criar-personas" },
-      { title: "Tutorial: Prompts para Marketing e Vendas", url: "https://university.rdstation.com/course/tutorial-criar-prompts-marketing-vendas" },
-      { title: "Tutorial: ROI de Marketing", url: "https://university.rdstation.com/course/tutorial-roi-marketing" },
-      { title: "Marketing Day 2026", url: "https://university.rdstation.com/course/evento-marketing-day" },
-      { title: "Certificação Exact Spotter na Prática", url: "https://university.rdstation.com/course/exact-spotter-na-pratica" },
-      { title: "Gestão de Vendas Gratuito", url: "https://university.rdstation.com/course/curso-gestao-vendas-gratuito" },
-      { title: "Imersão em Planejamento de Marketing e Vendas 2026", url: "https://university.rdstation.com/course/evento-imersao-planejamento" },
-      { title: "Vendas, Processos e Escala para Agências", url: "https://university.rdstation.com/course/vendas-processos-escala" },
-      { title: "Primeiros passos nos Marketplaces", url: "https://university.rdstation.com/course/curso-primeiros-passos-nos-marketplaces" },
-      { title: "RD Summit Live Show 2025", url: "https://university.rdstation.com/course/rd-summit-live-show" },
-      { title: "Novo Inbound Marketing", url: "https://university.rdstation.com/course/curso-novo-inbound-marketing" },
-      { title: "Sales Day 2025", url: "https://university.rdstation.com/course/evento-sales-day-2025" },
-      { title: "Certificação RD Station Conversas", url: "https://university.rdstation.com/course/rd-station-conversas-na-pratica" },
-      { title: "ROI com Eventos Presenciais", url: "https://university.rdstation.com/course/live-roi-eventos-presenciais-rdsummit" },
-      { title: "Eventos Presenciais para Marketing e Vendas", url: "https://university.rdstation.com/course/live-estrategia-eventos-presenciais-rdsummit" },
-      { title: "Marketing para Ecommerce", url: "https://university.rdstation.com/course/curso-marketing-para-ecommerce" },
-      { title: "WhatsApp para Marketing, Vendas e Atendimento", url: "https://university.rdstation.com/course/aprofundamento-em-whatsapp-para-marketing-vendas-e-atendimento-multiproduct" },
-      { title: "Exact Sales Spotter para Parceiros", url: "https://university.rdstation.com/course/exact-sales-spotter-na-pratica-partner-blk" },
-      { title: "Gestão de Pré-Vendas", url: "https://university.rdstation.com/course/exact-gestao-de-pre-vendas" },
-      { title: "Certificação em BDR", url: "https://university.rdstation.com/course/exact-certificacao-em-bdr" },
-      { title: "Certificação Plano Advanced RD Station Marketing", url: "https://university.rdstation.com/course/certificacao-plano-rd-station-marketing-plano-advanced" },
-      { title: "RD Station CRM na Prática — Parceiros", url: "https://university.rdstation.com/course/rd-station-crm-na-pratica-partner" },
-      { title: "RD Station Conversas na Prática — Parceiros", url: "https://university.rdstation.com/course/rd-station-conversas-na-pratica-partner" },
-      { title: "RD Station Marketing na Prática — Parceiros", url: "https://university.rdstation.com/course/rd-station-marketing-na-pratica-partner" },
-      { title: "Boost: Formação para Agências", url: "https://university.rdstation.com/course/boost-formacao-completa-para-agencias" },
-      { title: "Black Friday 2026 na Prática", url: "https://university.rdstation.com/course/como-se-preparar-para-a-black-friday-multiproduct" },
-      { title: "Agência Expert", url: "https://university.rdstation.com/course/agencia-expert-partner" },
-      { title: "Tutorial: Google Analytics 4", url: "https://university.rdstation.com/course/tudo-sobre-google-analytics-4" },
-      { title: "Tutorial: UTMs", url: "https://university.rdstation.com/course/como-usar-utms-nas-acoes-de-marketing" },
-      { title: "Certificação RD Station CRM", url: "https://university.rdstation.com/course/rd-station-crm-na-pratica" },
-      { title: "Instagram e TikTok Gratuito", url: "https://university.rdstation.com/course/curso-de-instagram-tiktok-gratuito" },
-      { title: "Certificação RD Station Marketing", url: "https://university.rdstation.com/course/rd-station-marketing-na-pratica" },
-      { title: "Marketing Digital para Iniciantes", url: "https://university.rdstation.com/course/curso-de-marketing-digital-para-iniciantes" },
-      { title: "Marketing Digital Gratuito", url: "https://university.rdstation.com/course/curso-de-marketing-digital-gratuito" },
-      { title: "PEACE: Gestão de Vendas", url: "https://university.rdstation.com/course/peace-metodologia-para-gestao-de-vendas" },
-      { title: "Introdução ao Inside Sales", url: "https://university.rdstation.com/course/introducao-ao-inside-sales" }
-    ]
+    description: "Curso gratuito da Universidade RD Station, descoberto pelo sitemap oficial.",
+    minimumRecords: 20,
+    failOnIncomplete: true
   },
   {
     portal: "ENAP",
@@ -562,6 +522,7 @@ const CATALOGS = [
   },
   {
     portal: "Futuro Digital",
+    sitemap: true,
     source: "https://www.futuro.digital/cursos-gratuitos?estado=dn&estado=nacional&estado=PB&category-1=cursos-gratuitos&fuzzy=0&operator=and&facets=estado%2Ccategory-1%2Cfuzzy%2Coperator&sort=price_desc&page=0",
     urls: [
       "https://www.futuro.digital/cursos-gratuitos?estado=dn&estado=nacional&estado=PB&category-1=cursos-gratuitos&fuzzy=0&operator=and&facets=estado%2Ccategory-1%2Cfuzzy%2Coperator&sort=price_desc&page=0"
@@ -615,6 +576,7 @@ const CATALOGS = [
   },
   {
     portal: "Harvard",
+    sitemap: true,
     source: "https://pll.harvard.edu/catalog?price%5B1%5D=1&max_price=&start_date=&keywords=&url=",
     urls: [
       "https://pll.harvard.edu/catalog?price%5B1%5D=1&max_price=&start_date=&keywords=&url="
@@ -686,6 +648,7 @@ const CATALOGS = [
   },
   {
     portal: "Ensino Einstein",
+    sitemap: true,
     source: "https://ensino.einstein.br/curta-duracao/cursos-gratuitos?O=OrderByScoreDESC",
     urls: [
       "https://ensino.einstein.br/curta-duracao/cursos-gratuitos?O=OrderByScoreDESC"
@@ -803,6 +766,7 @@ const CATALOGS = [
   },
   {
     portal: "Khan Academy",
+    sitemap: true,
     source: "https://pt.khanacademy.org/computing",
     urls: [
       "https://pt.khanacademy.org/computing",
@@ -889,6 +853,7 @@ const CATALOGS = [
   },
   {
     portal: "Escola de Pessoas",
+    sitemap: true,
     source: "https://escoladepessoas.com.br/trilha/consultoria/",
     urls: [
       "https://escoladepessoas.com.br/trilha/consultoria/#cursos",
@@ -1726,6 +1691,91 @@ async function collectHttpPortal(config) {
   };
 }
 
+// Camada de descoberta por sitemap (piloto): lê robots.txt + sitemap.xml
+// do domínio, segue índice de sitemaps (teto de 25 filhos) e devolve as
+// URLs que casam o padrão de curso do portal. É fonte complementar em
+// união com a coleta normal — erro aqui não derruba o portal.
+async function collectSitemapRecords(config) {
+  const headers = {
+    accept: "application/xml,text/xml,text/plain,*/*",
+    "accept-language": "pt-BR,pt;q=0.9,en;q=0.8",
+    "user-agent":
+      "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/140 Safari/537.36"
+  };
+  const records = new Map();
+  const errors = [];
+  const locs = (xml) =>
+    [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/gi)].map((match) =>
+      match[1].replace(/&amp;/g, "&")
+    );
+  const getText = async (url) => {
+    const response = await fetchWithTimeout(url, { headers, redirect: "follow" });
+    const text = (await response.text()).slice(0, 8_000_000);
+    if (!response.ok) {
+      throw new Error("HTTP " + response.status);
+    }
+    return text;
+  };
+
+  for (const host of (config.hosts || []).slice(0, 3)) {
+    let declared = [];
+    try {
+      const robots = await getText("https://" + host + "/robots.txt");
+      declared = [...robots.matchAll(/^sitemap:\s*(\S+)/gim)].map((match) => match[1]);
+    } catch {
+      // robots.txt ausente/ilegível: tenta os caminhos padrão mesmo assim
+    }
+    const candidates = [
+      ...new Set([
+        ...declared,
+        "https://" + host + "/sitemap.xml",
+        "https://" + host + "/sitemap_index.xml"
+      ])
+    ].slice(0, 4);
+
+    for (const candidate of candidates) {
+      let xml;
+      try {
+        xml = await getText(candidate);
+      } catch (error) {
+        errors.push(candidate + " -> " + (error instanceof Error ? error.message : String(error)));
+        continue;
+      }
+      if (!xml.includes("<loc>")) {
+        continue;
+      }
+      const urls = [];
+      if (/<sitemapindex/i.test(xml)) {
+        for (const child of locs(xml).slice(0, 25)) {
+          try {
+            urls.push(...locs(await getText(child)));
+          } catch (error) {
+            errors.push(child + " -> " + (error instanceof Error ? error.message : String(error)));
+          }
+          if (urls.length > 200000) break;
+        }
+      } else {
+        urls.push(...locs(xml));
+      }
+      for (const rawUrl of urls) {
+        const url = canonicalUrl(rawUrl);
+        if (!url || records.has(url)) continue;
+        let hostname;
+        try {
+          hostname = new URL(url).hostname;
+        } catch {
+          continue;
+        }
+        if (!allowedHost(hostname, config) || !config.match.test(url)) continue;
+        // Título vazio de propósito: o merge preserva o título já
+        // catalogado e só deriva do slug para curso realmente novo.
+        if (usefulTitle(titleFromSlug(url))) records.set(url, { url, title: "" });
+      }
+    }
+  }
+  return { records: [...records.values()], errors };
+}
+
 async function collectPortal(browser, config) {
   if (config.httpOnly) {
     return collectHttpPortal(config);
@@ -2133,6 +2183,16 @@ try {
     let merged;
     try {
       result = await collectPortal(browser, config);
+      if (config.sitemap) {
+        const fromSitemap = await collectSitemapRecords(config);
+        const known = new Set(result.records.map((record) => canonicalUrl(record.url)));
+        const added = fromSitemap.records.filter(
+          (record) => !known.has(canonicalUrl(record.url))
+        );
+        result.records.push(...added);
+        result.sitemapDiscovered = fromSitemap.records.length;
+        result.errors.push(...fromSitemap.errors.map((error) => "sitemap: " + error));
+      }
       validation = validateCollectedResult(result, config);
       merged = mergePortalCourses(previous, result.records, config, validation);
     } catch (error) {
@@ -2176,7 +2236,10 @@ try {
     });
     console.log(
       config.portal + ": " + merged.status +
-        ", encontrados=" + merged.discovered + ", total=" + merged.courses.length
+        ", encontrados=" + merged.discovered + ", total=" + merged.courses.length +
+        (result.sitemapDiscovered !== undefined
+          ? ", sitemap=" + result.sitemapDiscovered
+          : "")
     );
 
     if (result.records.length > 0 && validation.valid) {
