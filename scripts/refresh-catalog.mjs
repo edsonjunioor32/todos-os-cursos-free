@@ -245,6 +245,9 @@ const CATALOGS = [
     category: "Cursos gratuitos",
     cert: "free",
     description: "Curso gratuito do Senac EAD.",
+    // Catálogo atual é bem menor que o histórico preservado; sem isto
+    // a coleta nunca passa do mínimo de 25% e nada atualiza/expira.
+    mergeMinimumRatio: 0.1,
     maxPages: 24
   },
   {
@@ -525,11 +528,13 @@ const CATALOGS = [
     urls: ["https://www.unasus.gov.br/cursos/busca?status=com%20oferta%20aberta&busca=no_orgao::Universidade%20Federal%20de%20Santa%20Catarina&ordenacao=Relev%C3%A2ncia%20na%20busca"],
     hosts: ["www.unasus.gov.br"],
     match: /www\.unasus\.gov\.br\/cursos\/(?!busca)[^?#]+/i,
+    // Links de navegação que entraram como "curso" no catálogo antigo.
+    exclude: /unasus\.gov\.br\/cursos\/(?:sobre|matriculas|historico_educacional)(?:[/?#]|$)/i,
     category: "Saúde",
     cert: "check",
     description: "Curso com oferta aberta da UNA-SUS.",
     minimumRecords: 1,
-    failOnIncomplete: false,
+    failOnIncomplete: true,
     maxPages: 20
   },
   {
@@ -797,8 +802,13 @@ const CATALOGS = [
   },
   {
     httpOnly: true,
-    httpExportUrl: "https://www.escolavirtual.gov.br/catalogo/exportar/csv",
-    httpExportFormat: "pipe",
+    // A exportação CSV antiga morreu com o novo SPA; a API oficial
+    // api-evg.enap.gov.br/v1/cursos lista o catálogo (limit máx. 100).
+    httpApiUrl: "https://api-evg.enap.gov.br/v1/cursos",
+    httpApiPageSize: 100,
+    httpApiMaxPages: 20,
+    httpApiIdField: "id_curso",
+    httpApiTitleField: "tx_nome_curso",
     httpCoursePath: "/curso/{id}",
     portal: "Escola Virtual Gov",
     source: "https://www.escolavirtual.gov.br/catalogo",
@@ -822,7 +832,7 @@ const CATALOGS = [
     strictCoverage: true,
     requireReportedCount: true,
     coverageRatio: 1,
-    failOnIncomplete: false,
+    failOnIncomplete: true,
     maxPages: 90
   },
   {
@@ -1655,6 +1665,63 @@ async function collectHttpPortal(config) {
     };
   }
 
+  if (config.httpApiUrl) {
+    try {
+      const pageSize = Math.max(1, Number(config.httpApiPageSize || 100));
+      const maxApiPages = Number(config.httpApiMaxPages || 20);
+      for (let page = 1; page <= maxApiPages; page += 1) {
+        const apiUrl = new URL(config.httpApiUrl);
+        apiUrl.searchParams.set("limit", String(pageSize));
+        apiUrl.searchParams.set("page", String(page));
+        const response = await fetchWithTimeout(apiUrl.toString(), {
+          headers: { ...requestHeaders, accept: "application/json" },
+          redirect: "follow"
+        });
+        if (!response.ok) {
+          throw new Error("HTTP " + response.status + " na página " + page);
+        }
+        const payload = await response.json();
+        const items = Array.isArray(payload?.data) ? payload.data : [];
+        if (Number.isFinite(payload?.meta?.total)) {
+          reportedCount = payload.meta.total;
+        }
+        for (const item of items) {
+          const title = usefulTitle(item?.[config.httpApiTitleField || "title"]);
+          const id = item?.[config.httpApiIdField || "id"];
+          if (!title || id === undefined || id === null) {
+            continue;
+          }
+          const courseUrl = canonicalUrl(
+            new URL(
+              config.httpCoursePath.replace("{id}", String(id)),
+              config.source
+            ).toString()
+          );
+          if (courseUrl && config.match && config.match.test(courseUrl)) {
+            records.set(courseUrl, { url: courseUrl, title });
+          }
+        }
+        visited.add(apiUrl.toString());
+        const lastPage = Number(payload?.meta?.last_page || page);
+        if (!items.length || page >= lastPage) {
+          break;
+        }
+      }
+      if (records.size > 0) {
+        return {
+          records: [...records.values()],
+          visited: visited.size,
+          reportedCount,
+          errors
+        };
+      }
+      throw new Error("API sem registros reconhecíveis");
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      errors.push(config.httpApiUrl + " -> " + message);
+    }
+  }
+
   if (config.httpExportUrl) {
     try {
       const response = await fetchWithTimeout(config.httpExportUrl, {
@@ -2213,7 +2280,12 @@ function mergePortalCourses(
 
   const minimum = Math.max(
     validPrevious.length
-      ? Math.max(1, Math.floor(validPrevious.length * 0.25))
+      ? Math.max(
+          1,
+          Math.floor(
+            validPrevious.length * Number(config.mergeMinimumRatio || 0.25)
+          )
+        )
       : 1,
     Number(config.minimumRecords || 0)
   );
@@ -2375,6 +2447,25 @@ try {
       degradedSources.push({ portal: config.portal, reasons: validation.reasons });
     }
 
+    // Preservação silenciosa não existe mais: portal que não atualizou
+    // entra no degradedSources com o motivo, mesmo sem failOnIncomplete.
+    if (
+      (merged.status === "preserved" || merged.status === "incomplete") &&
+      !degradedSources.some((entry) => entry.portal === config.portal)
+    ) {
+      const reasons = validation.reasons.length
+        ? validation.reasons
+        : [
+            "encontrados " + merged.discovered +
+              ", mínimo para atualizar " + (merged.minimum || "?") +
+              "; catálogo anterior preservado"
+          ];
+      console.warn(
+        config.portal + " preservado sem atualizar: " + reasons.join("; ")
+      );
+      degradedSources.push({ portal: config.portal, reasons, preserved: true });
+    }
+
     mergedByPortal.set(config.portal, merged.courses);
     stats.push({
       portal: config.portal,
@@ -2476,9 +2567,10 @@ const pendingSources = CATALOGS
 const enabledDynamic = CATALOGS.filter(
   (config) => config.enabled !== false && config.match
 ).length;
-if (degradedSources.length > enabledDynamic / 2) {
+const hardDegraded = degradedSources.filter((entry) => !entry.preserved);
+if (hardDegraded.length > enabledDynamic / 2) {
   console.error(
-    degradedSources.length + " de " + enabledDynamic +
+    hardDegraded.length + " de " + enabledDynamic +
       " portais dinâmicos degradaram; abortando sem publicar."
   );
   process.exit(1);
