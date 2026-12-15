@@ -9,6 +9,18 @@ const today = new Intl.DateTimeFormat("en-CA", {
   day: "2-digit"
 }).format(new Date());
 
+// Curso que some da coleta por mais de 60 dias é considerado encerrado e
+// sai do catálogo. Portal degradado/preservado nunca expira nada, e a
+// expiração por run é limitada a 25% do portal (mais antigos primeiro)
+// para uma coleta parcial não apagar o catálogo de uma vez.
+const COURSE_EXPIRY_DAYS = 60;
+function daysSince(dateText) {
+  const then = Date.parse(dateText || "");
+  const now = Date.parse(today);
+  if (!Number.isFinite(then) || !Number.isFinite(now)) return null;
+  return Math.floor((now - then) / 86400000);
+}
+
 // Nenhuma requisição pode pendurar a coleta inteira: teto de 30s por fetch.
 const FETCH_TIMEOUT_MS = 30000;
 function fetchWithTimeout(url, options = {}) {
@@ -2072,7 +2084,8 @@ function buildRecord(config, item, previous) {
     portal: config.portal,
     source: config.source,
     title,
-    url: previous?.url || item.url
+    url: previous?.url || item.url,
+    lastSeen: today
   };
 }
 
@@ -2137,11 +2150,13 @@ function mergePortalCourses(
     validPrevious.map((course) => [canonicalUrl(course.url), course])
   );
 
+  const staticKeys = new Set();
   for (const item of config.staticCourses || []) {
     const key = canonicalUrl(item.url);
     if (!key) {
       continue;
     }
+    staticKeys.add(key);
     const old = byUrl.get(key);
     byUrl.set(key, buildRecord(config, item, old));
   }
@@ -2185,16 +2200,40 @@ function mergePortalCourses(
     };
   }
 
+  const discoveredKeys = new Set();
   for (const item of discovered) {
     const key = canonicalUrl(item.url);
+    discoveredKeys.add(key);
     const old = byUrl.get(key);
     byUrl.set(key, buildRecord(config, item, old));
+  }
+
+  // Expiração: curso anterior não descoberto nesta coleta e sem ser visto
+  // há mais de COURSE_EXPIRY_DAYS sai. Sem lastSeen (catálogo antigo) ganha
+  // a data de hoje como linha de base, sem expirar na migração.
+  let expired = 0;
+  const expirable = [];
+  for (const [key, course] of byUrl) {
+    if (discoveredKeys.has(key) || staticKeys.has(key)) continue;
+    const age = daysSince(course.lastSeen);
+    if (age === null) {
+      byUrl.set(key, { ...course, lastSeen: today });
+    } else if (age > COURSE_EXPIRY_DAYS) {
+      expirable.push([key, age]);
+    }
+  }
+  expirable.sort((a, b) => b[1] - a[1]);
+  const expiryCap = Math.max(1, Math.floor(validPrevious.length * 0.25));
+  for (const [key] of expirable.slice(0, expiryCap)) {
+    byUrl.delete(key);
+    expired += 1;
   }
 
   return {
     courses: [...byUrl.values()],
     status: "updated",
-    discovered: discovered.length
+    discovered: discovered.length,
+    expired
   };
 }
 
@@ -2308,6 +2347,7 @@ try {
     console.log(
       config.portal + ": " + merged.status +
         ", encontrados=" + merged.discovered + ", total=" + merged.courses.length +
+        (merged.expired ? ", expirados=" + merged.expired : "") +
         (result.sitemapDiscovered !== undefined
           ? ", sitemap=" + result.sitemapDiscovered
           : "")
