@@ -976,6 +976,48 @@ const CATALOGS = [
     maxPages: 20,
     minimumRecords: 20,
     failOnIncomplete: true
+  },
+  {
+    portal: "SEST SENAT",
+    sitemap: true,
+    source: "https://digital.sestsenat.org.br/cursos",
+    urls: [],
+    hosts: ["digital.sestsenat.org.br"],
+    // EaD do Sistema S: cursos e certificado gratuitos, sem preço na página.
+    match: /digital\.sestsenat\.org\.br\/cursos\/[^/?#]+/i,
+    category: "Cursos gratuitos",
+    cert: "free",
+    description: "Curso online gratuito da EaD SEST SENAT, descoberto pelo sitemap oficial.",
+    minimumRecords: 50,
+    failOnIncomplete: true
+  },
+  {
+    portal: "GINEAD",
+    sitemap: true,
+    source: "https://www.ginead.com.br/cursos",
+    urls: [],
+    hosts: ["www.ginead.com.br"],
+    // Curso gratuito; certificado opcional pago (mesmo modelo do Prime Cursos).
+    match: /ginead\.com\.br\/curso\/[^/?#]+/i,
+    category: "Cursos gratuitos",
+    cert: "maybe",
+    description: "Curso online gratuito da GINEAD, descoberto pelo sitemap oficial.",
+    minimumRecords: 100,
+    failOnIncomplete: true
+  },
+  {
+    portal: "Pensar Cursos",
+    sitemap: true,
+    source: "https://www.pensarcursos.com.br/cursos",
+    urls: [],
+    hosts: ["www.pensarcursos.com.br"],
+    // Curso gratuito; certificado opcional pago (mesmo modelo do Prime Cursos).
+    match: /pensarcursos\.com\.br\/curso\/[^/?#]+/i,
+    category: "Cursos gratuitos",
+    cert: "maybe",
+    description: "Curso online gratuito da Pensar Cursos, descoberto pelo sitemap oficial.",
+    minimumRecords: 500,
+    failOnIncomplete: true
   }
 ];
 
